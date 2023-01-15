@@ -1,3 +1,4 @@
+BairBnb Store Shape:
 store = {
   session: {},
   spots: {
