@@ -1,2 +1,3 @@
-Feature: Spots - Required 1st feature with Full CRUD
-Feature: Bookings
+Feature 1: Spots - Full CRUD (Tuesday, Wednesday)
+Feature 2: Bookings (Thursday)
+Project test by TA (Friday)
